@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "From Career Confusion to Career Clarity. Your personal AI-powered career development operating system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
